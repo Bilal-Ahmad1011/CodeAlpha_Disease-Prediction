@@ -1,10 +1,5 @@
 # Disease Prediction from Medical Data
-
-CodeAlpha Machine Learning Internship — Task 4.
-
-An educational Streamlit project that predicts heart disease, diabetes, and
-breast cancer from three public medical datasets using saved machine learning
-pipelines.
+ A web-based machine learning application that predicts heart disease, diabetes, and breast cancer using publicly available medical datasets and trained machine learning models.
 
 ## Main Features
 
@@ -31,21 +26,27 @@ Selected Logistic Regression models; held-out test accuracy:
 
 ## Project Screenshots
 
-### Home Page
+**Home page — available disease prediction modules**
 
-![Home page showing the three prediction modules](screenshots/Homepage.png)
+![Home page](screenshots/Homepage.png)
 
-### Heart Disease Prediction
+**Heart Disease Prediction**
 
-![Heart disease prediction form and result](screenshots/heart_disease_present.png)
+| Disease present | No disease detected |
+|---|---|
+| ![Heart disease present](screenshots/heart_disease_present.png) | ![No heart disease](screenshots/no_heart_disease.png) |
 
-### Diabetes Prediction
+**Diabetes Prediction**
 
-![Diabetes prediction form and result](<screenshots/Diabetes indicated.png>)
+| Diabetes indicated | No diabetes indicated |
+|---|---|
+| ![Diabetes indicated](<screenshots/Diabetes indicated.png>) | ![No diabetes indicated](<screenshots/No diabetes indicated.png>) |
 
-### Breast Cancer Prediction
+**Breast Cancer Prediction**
 
-![Breast cancer prediction form and malignant result](screenshots/BreastCancer_cancerous.png)
+| Malignant prediction | Benign prediction |
+|---|---|
+| ![Malignant breast cancer prediction](screenshots/BreastCancer_cancerous.png) | ![Benign breast cancer prediction](screenshots/BreastCancer_non-cancerous.png) |
 
 ## Installation and Setup
 
